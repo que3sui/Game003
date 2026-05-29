@@ -1,0 +1,26 @@
+# OS files
+Thumbs.db
+.DS_Store
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+.venv
+venv/
+
+# Node
+node_modules/
+pnpm-lock.yaml
+Cargo.lock
+
+# IDE
+.idea/
+.vscode/
+*.code-workspace
+
+# Git (submodule hooks - not needed here)
+*.gitkeep
