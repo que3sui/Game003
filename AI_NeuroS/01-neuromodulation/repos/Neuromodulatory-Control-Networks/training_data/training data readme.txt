@@ -1,1 +1,0 @@
-This is the default directory where your training files will go. This version of the NCN architecture trains on .txt files. You may put all your .txt files in this directory then run `prepare_data.py` to produce the .bin file used for training.

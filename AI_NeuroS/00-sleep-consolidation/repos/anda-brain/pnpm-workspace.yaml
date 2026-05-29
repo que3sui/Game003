@@ -1,9 +1,0 @@
-packages:
-  - "anda-brain-openclaw"
-allowBuilds:
-  esbuild: true
-  koffi: true
-  protobufjs: true
-  sharp: true
-onlyBuiltDependencies:
-  - esbuild
